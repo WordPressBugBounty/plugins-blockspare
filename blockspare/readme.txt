@@ -4,9 +4,9 @@ Contributors: blockspare, afthemes
 Donate link: https://www.blockspare.com/
 Tags: gutenberg blocks, post slider, blog, post grid, page builder
 Requires at least: 5.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 5.2.7
+Stable tag: 5.2.8
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -14,9 +14,13 @@ Build news, magazine, blog and business sites with 60+ Gutenberg blocks, AI tool
 
 == Description ==
 
+[youtube https://www.youtube.com/watch?v=xBRgibbtcX8]
+
 [**BlockSpare**](https://blockspare.com/) is a powerful Gutenberg blocks plugin built for publishers, bloggers, businesses, agencies, and content creators who want to build beautiful WordPress websites using the native Block Editor.
 
 Whether you're creating an **[online newspaper](https://demos.blockspare.com/newspare/dailynews), [digital magazine](https://demos.blockspare.com/newspare/techwire), [personal blog](https://demos.blockspare.com/newspare/healthmag), [business website](https://demos.blockspare.com/newspare/enterprise), [corporate site](https://demos.blockspare.com/newspare/standard-solutions), [portfolio](https://demos.blockspare.com/newspare/prime-generic), [landing page](https://demos.blockspare.com/newspare/environment-care), or [editorial publication](https://demos.blockspare.com/newspare/espanol)**, BlockSpare provides the blocks, templates, layouts, and publishing tools you need to build professional websites without relying on heavy page builders or writing custom code.
+
+[youtube https://www.youtube.com/watch?v=OPne43kP-ew]
 
 Trusted by **17,000+ WordPress users**, BlockSpare includes **60+ Gutenberg blocks**, **137+ starter templates**, **270+ ready-made sections**, and powerful tools for building content-rich websites—all designed to work naturally with the WordPress Block Editor.
 
