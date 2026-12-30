@@ -89,7 +89,7 @@ if (!class_exists('Templatespare_Starter_Sites')) {
       // Starter site notice.
         ?>
 
-        <div id="templatespare-plugin-install-activate" data-class=<?php echo $class; ?> current-theme=<?php echo esc_attr($this->theme_slug) ?> install=<?php echo json_encode($install); ?> activate=<?php echo json_encode($activate); ?> data-plugin-page='bspare-demo-import' message='<?php echo $message; ?>' ispro=''></div>
+        <div id="bs-templatespare-plugin-install-activate" data-class=<?php echo $class; ?> current-theme=<?php echo esc_attr($this->theme_slug) ?> install=<?php echo json_encode($install); ?> activate=<?php echo json_encode($activate); ?> data-plugin-page='bspare-demo-import' message='<?php echo $message; ?>' ispro=''></div>
 
       <?php
     }
